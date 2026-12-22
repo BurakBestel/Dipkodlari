@@ -1,0 +1,5 @@
+# DipProjeKod.py gereksinimleri (Python 3)
+numpy
+scipy
+scikit-image
+matplotlib
